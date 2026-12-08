@@ -11,7 +11,7 @@
 - **Репозиторий:** https://github.com/pyloly/WEB_1
 - **Макет Figma:** [открыть макет](https://www.figma.com/design/qOyJw0OAUvbixTUIUadaRP/Untitled?node-id=0-1&t=fgjf5ekLEkozXMXc-1)
 - **Презентация:** [открыть презентацию](https://drive.google.com/file/d/1Z9Vi-CfMeX4v-Pzm0zK4m6evcX0-EYwW/view?usp=sharing)
-- - **Презентация(Canva):** [открыть презентацию](https://canva.link/t9f7jmwd52ht5vz)
+- **Презентация(Canva):** [открыть презентацию](https://canva.link/t9f7jmwd52ht5vz)
 ## Скриншоты
 
 ### Текущая погода и прогноз на 24 часа
