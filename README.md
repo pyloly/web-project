@@ -3,7 +3,7 @@
 <img width="928" height="802" alt="main" src="https://github.com/user-attachments/assets/2b210f42-76cf-4d1b-9d64-c0a03387c0a9" /> -->
 
 
-Веб-приложение прогноза погоды. Показывает текущую погоду, прогноз на ближайшие 24 часа и на 7 дней для выбранного города. Написано на HTML, CSS и чистом JavaScript, данные берутся из API [Open-Meteo](https://open-meteo.com/).
+Веб-сайт прогноза погоды. Показывает текущую погоду, прогноз на ближайшие 24 часа и на 7 дней для выбранного города. Написано на HTML, CSS и чистом JavaScript, данные берутся из API [Open-Meteo](https://open-meteo.com/).
 
 ## Ссылки
 
